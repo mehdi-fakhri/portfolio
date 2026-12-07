@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work — Mehdi Fakhri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="work.css">
+</head>
+
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo">MF<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a class="active" href="work.html">Work</a></li>
+      <li><a href="process.html">Process</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="first">
+      <p class="section-label">Selected work</p>
+      <h2 class="section-title">Projects</h2>
+      <p class="section-sub">Web design projects from Algonquin College and game development work built with Unity and
+        C#.</p>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterProjects('all', this)">All</button>
+        <button class="filter-btn" onclick="filterProjects('web', this)">Web Design</button>
+        <button class="filter-btn" onclick="filterProjects('game', this)">Game Dev</button>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card" data-cat="web">
+          <div class="project-thumb" style="background:#FEF9F0;">🥐</div>
+          <div class="project-body">
+            <span class="project-tag tag-web">HTML · CSS · Bootstrap</span>
+            <h3 class="project-title">Whimpsy Wisk Bakery</h3>
+            <p class="project-desc">A full multi-page bakery website with a homepage, blog section, pricing plans,
+              testimonials, and responsive navigation. Built for the MTM6210 midterm.</p>
+            <p class="project-role"><strong>My role:</strong> Designed and built all pages and the responsive
+              navigation.</p>
+            <div class="project-links">
+              <a href="https://mehdi-fakhri.github.io/midterm-6210/" target="_blank" class="project-link">Live site
+                →</a>
+              <a href="https://github.com/mehdi-fakhri/midterm-6210" target="_blank"
+                class="project-link secondary">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-cat="web">
+          <div class="project-thumb" style="background:#EDE9FE;">🐾</div>
+          <div class="project-body">
+            <span class="project-tag tag-web">HTML · CSS · Bootstrap</span>
+            <h3 class="project-title">MTM6201 Final Project</h3>
+            <p class="project-desc">Multi-page website built with Bootstrap, responsive design, and accessibility best
+              practices. Includes hover effects and semantic HTML. Designed in Figma first.</p>
+            <p class="project-role"><strong>My role:</strong> Designed the layout in Figma, then built the pages with
+              Bootstrap and semantic HTML.</p>
+            <div class="project-links">
+              <a href="https://mehdi-fakhri.github.io/mtm6201-final/" target="_blank" class="project-link">Live site
+                →</a>
+              <a href="https://github.com/mehdi-fakhri/mtm6201-final" target="_blank"
+                class="project-link secondary">GitHub</a>
+              <a href="process.html" class="project-link">See the process</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-cat="web">
+          <div class="project-thumb" style="background:#D1FAE5;">💻</div>
+          <div class="project-body">
+            <span class="project-tag tag-web">HTML · CSS</span>
+            <h3 class="project-title">MTM6130 Final Project</h3>
+            <p class="project-desc">A single-page website focused on clean HTML structure and custom CSS styling and
+              layout techniques.</p>
+            <p class="project-role"><strong>My role:</strong> Wrote the HTML structure and custom CSS layout.</p>
+            <div class="project-links">
+              <a href="https://mehdi-fakhri.github.io/mtm6130-final/" target="_blank" class="project-link">Live site
+                →</a>
+              <a href="https://github.com/mehdi-fakhri/mtm6130-final" target="_blank"
+                class="project-link secondary">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-cat="game">
+          <div class="project-thumb" style="background:#FEF3C7;">🧙</div>
+          <div class="project-body">
+            <span class="project-tag tag-game">Unity · C# · RPG</span>
+            <h3 class="project-title">Lvl 2 Wizard — RPG Game</h3>
+            <p class="project-desc">A 2D RPG built in Unity with C#. Features enemy AI using the A* Pathfinding
+              algorithm, player mechanics, and game systems developed over several months.</p>
+            <p class="project-role"><strong>My role:</strong> Programmed the player mechanics and enemy AI pathfinding.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/minato1133/lvl2-wizard" target="_blank" class="project-link">View on GitHub
+                →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-cat="game">
+          <div class="project-thumb" style="background:#FEE2E2;">🎯</div>
+          <div class="project-body">
+            <span class="project-tag tag-game">Unity · C# · HLSL Shaders</span>
+            <h3 class="project-title">2D Top-Down Shooter</h3>
+            <p class="project-desc">A 2D top-down shooter built in Unity. Includes custom HLSL shaders for visual
+              effects, player controls, shooting mechanics, and enemy behavior.</p>
+            <p class="project-role"><strong>My role:</strong> Built the shooting mechanics and wrote the HLSL visual
+              effects.</p>
+            <div class="project-links">
+              <a href="https://github.com/minato1133/2D-Top-Down-Shooter-Tutotial" target="_blank"
+                class="project-link">View on GitHub →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      function filterProjects(cat, btn) {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.project-card').forEach(card => {
+          card.style.display = (cat === 'all' || card.dataset.cat === cat) ? '' : 'none';
+        });
+      }
+    </script>
+  </main>
+
+  <footer>
+    <p>© 2026 Mehdi Fakhri · Ottawa, Canada</p>
+  </footer>
+</body>
+
+</html>

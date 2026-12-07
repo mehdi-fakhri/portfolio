@@ -1,176 +1,329 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mehdi Fakhri — Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mehdi Fakhri — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<nav>
-  <a href="#home" class="nav-logo">MF<span>.</span></a>
-  <ul class="nav-links">
-    <li><a href="#projects">Work</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</nav>
+  <nav>
+    <a href="#home" class="nav-logo">MF<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#projects">Work</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
 
-<!-- HERO -->
-<section class="hero" id="home" style="max-width:100%;">
-  <div class="hero-inner">
-    <div class="hero-badge"><span class="badge-dot"></span>Available for Co-op — Algonquin College, 2026</div>
-    <h1>Mehdi<br><span class="accent">Fakhri.</span></h1>
-    <p class="hero-desc">Interactive Media Design student at Algonquin College. I build websites, design interfaces, and develop games. Based in Ottawa.</p>
-    <div class="hero-cta">
-      <a href="#projects" class="btn btn-primary">View my work</a>
-      <a href="mailto:mehdi.fakhri30@gmail.com" class="btn btn-outline">Get in touch</a>
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="hero-badge"><span class="badge-dot"></span>Available for Co-op — Algonquin College, 2026</div>
+      <h1>Mehdi<br><span class="accent">Fakhri.</span></h1>
+      <p class="hero-desc">Interactive Media Design student at Algonquin College seeking a junior front-end developer
+        role. I build websites, design interfaces, and develop games. Based in Ottawa.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View my work</a>
+        <a href="mailto:mehdi.fakhri30@gmail.com" class="btn btn-outline">Get in touch</a>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<hr class="full-divider">
+  <hr class="full-divider">
 
-<!-- PROJECTS -->
-<section id="projects">
-  <p class="section-label">Selected work</p>
-  <h2 class="section-title">Projects</h2>
-  <p class="section-sub">Web design projects from Algonquin College and game development work built with Unity and C#.</p>
+  <section id="projects">
+    <p class="section-label">Selected work</p>
+    <h2 class="section-title">Projects</h2>
+    <p class="section-sub">Web design projects from Algonquin College and game development work built with Unity and C#.
+    </p>
 
-  <div class="filter-bar">
-    <button class="filter-btn active" onclick="filterProjects('all', this)">All</button>
-    <button class="filter-btn" onclick="filterProjects('web', this)">Web Design</button>
-    <button class="filter-btn" onclick="filterProjects('game', this)">Game Dev</button>
-  </div>
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterProjects('all', this)">All</button>
+      <button class="filter-btn" onclick="filterProjects('web', this)">Web Design</button>
+      <button class="filter-btn" onclick="filterProjects('game', this)">Game Dev</button>
+    </div>
 
-  <div class="projects-grid" id="projects-grid">
+    <div class="projects-grid">
+      <div class="project-card" data-cat="web">
+        <div class="project-thumb" style="background:#FEF9F0;">🥐</div>
+        <div class="project-body">
+          <span class="project-tag tag-web">HTML · CSS · Bootstrap</span>
+          <h3 class="project-title">Whimpsy Wisk Bakery</h3>
+          <p class="project-desc">A full multi-page bakery website with a homepage, blog section, pricing plans,
+            testimonials, and responsive navigation. Built for the MTM6210 midterm.</p>
+          <p class="project-role"><strong>My role:</strong> Designed and built all pages and the responsive navigation.
+          </p>
+          <div class="project-links">
+            <a href="https://mehdi-fakhri.github.io/midterm-6210/" target="_blank" class="project-link">Live site →</a>
+            <a href="https://github.com/mehdi-fakhri/midterm-6210" target="_blank"
+              class="project-link secondary">GitHub</a>
+          </div>
+        </div>
+      </div>
 
-    <!-- WEB: Whimpsy Wisk Bakery -->
-    <div class="project-card" data-cat="web">
-      <div class="project-thumb" style="background:#FEF9F0;">🥐</div>
-      <div class="project-body">
-        <span class="project-tag tag-web">HTML · CSS · Bootstrap</span>
-        <h3 class="project-title">Whimpsy Wisk Bakery</h3>
-        <p class="project-desc">A full multi-page bakery website with a homepage, blog section, pricing plans, testimonials, and responsive navigation. Built for MTM6210 midterm.</p>
-        <div class="project-links">
-          <a href="https://mehdi-fakhri.github.io/midterm-6210/" target="_blank" class="project-link">Live site →</a>
-          <a href="https://github.com/mehdi-fakhri/midterm-6210" target="_blank" class="project-link secondary">GitHub</a>
+      <div class="project-card" data-cat="web">
+        <div class="project-thumb" style="background:#EDE9FE;">🐾</div>
+        <div class="project-body">
+          <span class="project-tag tag-web">HTML · CSS · Bootstrap</span>
+          <h3 class="project-title">MTM6201 Final Project</h3>
+          <p class="project-desc">Multi-page website built with Bootstrap, responsive design, and accessibility best
+            practices. Includes hover effects and semantic HTML. Designed in Figma first.</p>
+          <p class="project-role"><strong>My role:</strong> Designed the layout in Figma, then built the pages with
+            Bootstrap and semantic HTML.</p>
+          <div class="project-links">
+            <a href="https://mehdi-fakhri.github.io/mtm6201-final/" target="_blank" class="project-link">Live site →</a>
+            <a href="https://github.com/mehdi-fakhri/mtm6201-final" target="_blank"
+              class="project-link secondary">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card" data-cat="web">
+        <div class="project-thumb" style="background:#D1FAE5;">💻</div>
+        <div class="project-body">
+          <span class="project-tag tag-web">HTML · CSS</span>
+          <h3 class="project-title">MTM6130 Final Project</h3>
+          <p class="project-desc">A single-page website focused on clean HTML structure and custom CSS styling and
+            layout techniques.</p>
+          <p class="project-role"><strong>My role:</strong> Wrote the HTML structure and custom CSS layout.</p>
+          <div class="project-links">
+            <a href="https://mehdi-fakhri.github.io/mtm6130-final/" target="_blank" class="project-link">Live site →</a>
+            <a href="https://github.com/mehdi-fakhri/mtm6130-final" target="_blank"
+              class="project-link secondary">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card" data-cat="game">
+        <div class="project-thumb" style="background:#FEF3C7;">🧙</div>
+        <div class="project-body">
+          <span class="project-tag tag-game">Unity · C# · RPG</span>
+          <h3 class="project-title">Lvl 2 Wizard — RPG Game</h3>
+          <p class="project-desc">A 2D RPG built in Unity with C#. Features enemy AI using the A* Pathfinding algorithm,
+            player mechanics, and game systems developed over several months.</p>
+          <p class="project-role"><strong>My role:</strong> Programmed the player mechanics and enemy AI pathfinding.
+          </p>
+          <div class="project-links">
+            <a href="https://github.com/minato1133/lvl2-wizard" target="_blank" class="project-link">View on GitHub
+              →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card" data-cat="game">
+        <div class="project-thumb" style="background:#FEE2E2;">🎯</div>
+        <div class="project-body">
+          <span class="project-tag tag-game">Unity · C# · HLSL Shaders</span>
+          <h3 class="project-title">2D Top-Down Shooter</h3>
+          <p class="project-desc">A 2D top-down shooter built in Unity. Includes custom HLSL shaders for visual effects,
+            player controls, shooting mechanics, and enemy behavior.</p>
+          <p class="project-role"><strong>My role:</strong> Built the shooting mechanics and wrote the HLSL visual
+            effects.</p>
+          <div class="project-links">
+            <a href="https://github.com/minato1133/2D-Top-Down-Shooter-Tutotial" target="_blank"
+              class="project-link">View on GitHub →</a>
+          </div>
         </div>
       </div>
     </div>
+  </section>
 
-    <!-- WEB: MTM6201 Final -->
-    <div class="project-card" data-cat="web">
-      <div class="project-thumb" style="background:#EDE9FE;">🐾</div>
-      <div class="project-body">
-        <span class="project-tag tag-web">HTML · CSS · Bootstrap</span>
-        <h3 class="project-title">MTM6201 Final Project</h3>
-        <p class="project-desc">Multi-page website built with Bootstrap, responsive design, and accessibility best practices. Includes hover effects and semantic HTML. Designed in Figma first.</p>
-        <div class="project-links">
-          <a href="https://mehdi-fakhri.github.io/mtm6201-final/" target="_blank" class="project-link">Live site →</a>
-          <a href="https://github.com/mehdi-fakhri/mtm6201-final" target="_blank" class="project-link secondary">GitHub</a>
-        </div>
+  <hr class="full-divider">
+
+  <section id="process">
+    <p class="section-label">Process &amp; reflection</p>
+    <h2 class="section-title">How I built this portfolio</h2>
+    <p class="section-sub">I planned the layout on paper, built it in HTML and CSS, and changed several things along the
+      way.</p>
+
+    <div class="process-grid">
+      <div class="process-step">
+        <h3 class="process-title">1. Wireframe</h3>
+        <div class="shot"><img src="process-sketch.jpg" alt="Hand-drawn wireframe of the home page and work page"
+            onerror="this.style.display='none'"><span>Add process-sketch.jpg</span></div>
+        <p class="process-text">A wireframe of the home page and the work page: navigation on top, a large name and
+          intro, and project cards with a picture, title, description, role, and links.</p>
+      </div>
+      <div class="process-step">
+        <h3 class="process-title">2. The result</h3>
+        <div class="shot"><img src="process-site.jpg" alt="Screenshot of the finished portfolio home page"
+            onerror="this.style.display='none'"><span>Add process-site.jpg</span></div>
+        <p class="process-text">The finished home page. The wireframe's structure carried through, with a purple accent
+          colour and a clear call to action to view my work.</p>
+      </div>
+      <div class="process-step process-decision">
+        <h3 class="process-title">3. What I changed</h3>
+        <ul class="change-list">
+          <li>Split one long page into separate pages, each with its own HTML and CSS, so visitors can find work,
+            process, and resume quickly.</li>
+          <li>Added a role line to every project, since a description of what was built does not show what I did.</li>
+          <li>Changed the typeface from Space Grotesk to Sora for a cleaner look.</li>
+          <li>Kept the navigation visible on phones. It was hidden at small sizes, so visitors on a phone could not move
+            between pages.</li>
+        </ul>
+      </div>
+      <div class="process-step">
+        <h3 class="process-title">4. What I would do next</h3>
+        <p class="process-text">Replace the emoji project thumbnails with real screenshots, and write a full case study
+          for each project covering the problem, my decisions, and the result.</p>
       </div>
     </div>
+  </section>
 
-    <!-- WEB: MTM6130 Final -->
-    <div class="project-card" data-cat="web">
-      <div class="project-thumb" style="background:#D1FAE5;">💻</div>
-      <div class="project-body">
-        <span class="project-tag tag-web">HTML · CSS</span>
-        <h3 class="project-title">MTM6130 Final Project</h3>
-        <p class="project-desc">Final project for MTM6130 — a single-page website focused on clean HTML structure and custom CSS styling and layout techniques.</p>
-        <div class="project-links">
-          <a href="https://mehdi-fakhri.github.io/mtm6130-final/" target="_blank" class="project-link">Live site →</a>
-          <a href="https://github.com/mehdi-fakhri/mtm6130-final" target="_blank" class="project-link secondary">GitHub</a>
-        </div>
+  <hr class="full-divider">
+
+  <section id="about">
+    <p class="section-label">Background</p>
+    <h2 class="section-title">About me</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I'm <strong>Mehdi Fakhri</strong>, an Interactive Media Design student at Algonquin College in Ottawa.
+          Originally from Casablanca, Morocco.</p>
+        <p>I completed a two-year diploma in <strong>game development</strong> in Casablanca before moving to Canada,
+          and I have worked in customer-facing retail and supervisor roles. I bring programming experience, design
+          thinking, and strong communication to my work. I'm comfortable in Unity, C#, HTML, CSS, and Figma.</p>
+        <p>I'm bilingual in <strong>French and English</strong>, and fluent in Arabic, which helps me work with a wide
+          range of teams and clients.</p>
+        <p>I'm looking for a <strong>junior front-end developer role</strong> or co-op placement where I can apply my
+          skills and keep learning.</p>
       </div>
-    </div>
-
-    <!-- GAME: RPG Wizard -->
-    <div class="project-card" data-cat="game">
-      <div class="project-thumb" style="background:#FEF3C7;">🧙</div>
-      <div class="project-body">
-        <span class="project-tag tag-game">Unity · C# · RPG</span>
-        <h3 class="project-title">Lvl 2 Wizard — RPG Game</h3>
-        <p class="project-desc">A 2D RPG built in Unity with C#. Features enemy AI using the A* Pathfinding algorithm, player mechanics, and game systems developed over several months.</p>
-        <div class="project-links">
-          <a href="https://github.com/minato1133/lvl2-wizard" target="_blank" class="project-link">View on GitHub →</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- GAME: Top Down Shooter -->
-    <div class="project-card" data-cat="game">
-      <div class="project-thumb" style="background:#FEE2E2;">🎯</div>
-      <div class="project-body">
-        <span class="project-tag tag-game">Unity · C# · HLSL Shaders</span>
-        <h3 class="project-title">2D Top-Down Shooter</h3>
-        <p class="project-desc">A 2D top-down shooter built in Unity. Includes custom HLSL shaders for visual effects, player controls, shooting mechanics, and enemy behavior.</p>
-        <div class="project-links">
-          <a href="https://github.com/minato1133/2D-Top-Down-Shooter-Tutotial" target="_blank" class="project-link">View on GitHub →</a>
-        </div>
-      </div>
-    </div>
-
-</section>
-
-<hr class="full-divider">
-
-<!-- ABOUT -->
-<section id="about">
-  <p class="section-label">Background</p>
-  <h2 class="section-title">About me</h2>
-  <div class="about-grid">
-    <div class="about-text">
-      <p>I'm <strong>Mehdi Fakhri</strong>, an Interactive Media Design student at Algonquin College in Ottawa. Originally from Casablanca, Morocco.</p>
-      <p>I studied <strong>game development</strong> for a year in Morocco before moving to Canada — so I bring both programming experience and design thinking to my work. I'm comfortable in Unity, C#, HTML, CSS, and design tools like Figma.</p>
-      <p>I'm bilingual in <strong>French and English</strong>, and fluent in Arabic, which helps me work with a wide range of teams and clients.</p>
-      <p>Currently seeking a <strong>co-op placement</strong> where I can apply my skills in a real-world environment and keep learning.</p>
-    </div>
-    <div>
       <div class="skills-list">
-        <div class="skill-item"><span class="skill-name">Web Design</span><span class="skill-tag">HTML · CSS · Bootstrap · JS</span></div>
-        <div class="skill-item"><span class="skill-name">Game Development</span><span class="skill-tag">Unity · C# · HLSL</span></div>
-        <div class="skill-item"><span class="skill-name">UI / UX Design</span><span class="skill-tag">Figma · Adobe XD</span></div>
-        <div class="skill-item"><span class="skill-name">Responsive Design</span><span class="skill-tag">Mobile-first · Accessibility</span></div>
-        <div class="skill-item"><span class="skill-name">Version Control</span><span class="skill-tag">Git · GitHub</span></div>
-        <div class="skill-item"><span class="skill-name">Languages</span><span class="skill-tag">Arabic · French · English</span></div>
+        <div class="skill-item"><span class="skill-name">Web Design</span><span class="skill-tag">HTML · CSS · Bootstrap
+            · JS</span></div>
+        <div class="skill-item"><span class="skill-name">Game Development</span><span class="skill-tag">Unity · C# ·
+            HLSL</span></div>
+        <div class="skill-item"><span class="skill-name">UI / UX Design</span><span class="skill-tag">Figma · Adobe
+            XD</span></div>
+        <div class="skill-item"><span class="skill-name">Responsive Design</span><span class="skill-tag">Mobile-first ·
+            Accessibility</span></div>
+        <div class="skill-item"><span class="skill-name">Version Control</span><span class="skill-tag">Git ·
+            GitHub</span></div>
+        <div class="skill-item"><span class="skill-name">Languages</span><span class="skill-tag">Arabic · French ·
+            English</span></div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<hr class="full-divider">
+  <hr class="full-divider">
 
-<!-- CONTACT -->
-<section id="contact" style="padding-top:80px; padding-bottom:100px;">
-  <div class="contact-box">
-    <p class="section-label">Let's talk</p>
-    <h2 class="section-title">Get in touch</h2>
-    <p>Open to co-op opportunities, freelance projects, and collaborations.</p>
-    <div class="contact-links">
-      <a href="mailto:mehdi.fakhri30@gmail.com">✉ mehdi.fakhri30@gmail.com</a>
-      <a href="tel:6477029521">📞 647-702-9521</a>
-      <a href="https://github.com/mehdi-fakhri" target="_blank">💻 GitHub</a>
+  <section id="resume">
+    <p class="section-label">Resume</p>
+    <h2 class="section-title">Mehdi Fakhri</h2>
+    <p class="section-sub">Junior front-end developer · Ottawa, Ontario</p>
+    <a href="resume.pdf" target="_blank" class="btn btn-primary">Download PDF</a>
+
+    <div class="resume-block">
+      <h3>Summary</h3>
+      <p>Bilingual (French and English) Interactive Media Design student who builds responsive websites and 2D games
+        with HTML, CSS, Bootstrap, JavaScript, Unity, and C#. Over three years of customer-facing retail experience,
+        including a supervisor role, with strong communication and teamwork.</p>
     </div>
-  </div>
-</section>
 
-<footer><p>© 2026 Mehdi Fakhri</p></footer>
+    <div class="resume-block">
+      <h3>Education</h3>
+      <div class="job">
+        <div class="job-head">
+          <h4>Interactive Media Design (Diploma)</h4><span>May 2025 – present</span>
+        </div>
+        <p>Algonquin College, Ottawa, ON. Expected graduation December 2026.</p>
+      </div>
+      <div class="job">
+        <div class="job-head">
+          <h4>Diploma of University Technology (D.U.T.)</h4><span>Oct 2019 – Jun 2021</span>
+        </div>
+        <p>OFPPT, Casablanca, Morocco. Specialization in Game Development.</p>
+      </div>
+      <div class="job">
+        <div class="job-head">
+          <h4>Baccalaureate in Physical Science</h4><span>Sep 2016 – Jul 2019</span>
+        </div>
+        <p>El Manara, Casablanca, Morocco.</p>
+      </div>
+    </div>
 
-<script>
-function filterProjects(cat, btn) {
-  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  document.querySelectorAll('.project-card').forEach(card => {
-    card.style.display = (cat === 'all' || card.dataset.cat === cat) ? '' : 'none';
-  });
-}
-</script>
+    <div class="resume-block">
+      <h3>Work experience</h3>
+      <div class="job">
+        <div class="job-head">
+          <h4>General Merchandise Associate, Walmart</h4><span>Jul 2025 – present</span>
+        </div>
+        <p>Help customers find products, operate the POS system, restock shelves, and support the electronics section.
+        </p>
+      </div>
+      <div class="job">
+        <div class="job-head">
+          <h4>FOH Supervisor, Supeco Casablanca</h4><span>Jan 2023 – Sep 2024</span>
+        </div>
+        <p>Processed high-volume daily transactions, handled purchases, returns, and inquiries, and trained new hires on
+          the POS system and customer service protocols.</p>
+      </div>
+      <div class="job">
+        <div class="job-head">
+          <h4>Retail Associate, Marjane Hypermarket</h4><span>Oct 2021 – Jun 2022</span>
+        </div>
+        <p>Helped customers choose products, monitored stock levels, and handled returns and exchanges according to
+          policy.</p>
+      </div>
+      <div class="job">
+        <div class="job-head">
+          <h4>Server, Oregal</h4><span>Jan 2021 – Jul 2021</span>
+        </div>
+        <p>Took orders, handled cash and payments, balanced tills, and followed health and safety rules in a fast-paced
+          restaurant.</p>
+      </div>
+    </div>
+
+    <div class="resume-block">
+      <h3>Skills</h3>
+      <p>HTML, CSS, Bootstrap, JavaScript, Unity, C#, HLSL, Figma, Git and GitHub, responsive design, accessibility,
+        customer service, POS systems, inventory management, Microsoft Office.</p>
+    </div>
+
+    <div class="resume-block">
+      <h3>Languages</h3>
+      <p>Arabic (native), English (fluent), French (fluent).</p>
+    </div>
+  </section>
+
+  <hr class="full-divider">
+
+  <section id="contact" style="padding-top:80px; padding-bottom:100px;">
+    <div class="contact-box">
+      <p class="section-label">Let's talk</p>
+      <h2 class="section-title">Get in touch</h2>
+      <p>Open to junior front-end roles, co-op placements, freelance projects, and collaborations.</p>
+      <div class="contact-links">
+        <a href="mailto:mehdi.fakhri30@gmail.com">✉ mehdi.fakhri30@gmail.com</a>
+        <a href="tel:6477029521">📞 647-702-9521</a>
+        <a href="https://github.com/mehdi-fakhri" target="_blank">💻 GitHub</a>
+        <a href="resume.pdf" target="_blank">📄 Resume (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Mehdi Fakhri · Ottawa, Canada</p>
+  </footer>
+
+  <script>
+    function filterProjects(cat, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.project-card').forEach(card => {
+        card.style.display = (cat === 'all' || card.dataset.cat === cat) ? '' : 'none';
+      });
+    }
+  </script>
 </body>
+
 </html>

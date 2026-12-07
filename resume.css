@@ -1,0 +1,21 @@
+.resume-block {
+  max-width: 720px;
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.resume-block h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.6rem;
+}
+
+.resume-block p {
+  color: var(--mid);
+  margin-bottom: 0.5rem;
+}
+
+.resume-block a {
+  color: var(--accent);
+  font-weight: 600;
+}
