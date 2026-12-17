@@ -665,6 +665,39 @@ section[id] {
     scroll-margin-top: 130px;
   }
 }
+
+/* Services */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.service-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.75rem;
+}
+.service-card.featured { border: 2px solid var(--accent); }
+.service-badge {
+  display: inline-block;
+  background: var(--accent-light);
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 0.75rem;
+}
+.service-card h3 { font-size: 1.2rem; }
+.service-price { font-size: 2rem; font-weight: 700; margin: 0.5rem 0 1rem; }
+.service-price span { font-size: 0.9rem; font-weight: 400; color: var(--muted); }
+.service-card ul { padding-left: 1.1rem; color: var(--mid); line-height: 1.9; }
+.services-note { font-size: 0.9rem; color: var(--muted); margin-bottom: 1.5rem; }
 </style>
 </head>
 <body>
@@ -675,6 +708,7 @@ section[id] {
     <li><a href="#projects">Work</a></li>
     <li><a href="#process">Process</a></li>
     <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
     <li><a href="#resume">Resume</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -874,6 +908,54 @@ section[id] {
     <h3>Languages</h3>
     <p>Arabic (native), English (fluent), French (fluent).</p>
   </div>
+</section>
+
+<hr class="full-divider">
+
+<section id="services">
+  <p class="section-label">Freelance</p>
+  <h2 class="section-title">Services</h2>
+  <p class="section-sub">I build clean, mobile-friendly websites for small businesses in Ottawa. Fixed prices, no surprises.</p>
+  <div class="services-grid">
+    <article class="service-card">
+      <h3>Starter Page</h3>
+      <p class="service-price">$450 <span>CAD</span></p>
+      <ul>
+        <li>One-page site: home, services, contact</li>
+        <li>Mobile-friendly layout</li>
+        <li>Contact form and click-to-call button</li>
+        <li>Basic Google search setup</li>
+        <li>2 rounds of revisions</li>
+        <li>Ready in 7 days</li>
+      </ul>
+    </article>
+    <article class="service-card featured">
+      <p class="service-badge">Most popular</p>
+      <h3>Business Site</h3>
+      <p class="service-price">$1,200 <span>CAD</span></p>
+      <ul>
+        <li>Up to 5 pages</li>
+        <li>Mobile-friendly and fast</li>
+        <li>Contact form, click-to-call and map</li>
+        <li>Help getting listed on Google Maps</li>
+        <li>2 rounds of revisions</li>
+        <li>Ready in 2 to 3 weeks</li>
+      </ul>
+    </article>
+    <article class="service-card">
+      <h3>Care Plan</h3>
+      <p class="service-price">$75 <span>CAD / month</span></p>
+      <ul>
+        <li>Hosting help and uptime checks</li>
+        <li>Security updates and monthly backups</li>
+        <li>Up to 1 hour of small changes a month</li>
+        <li>Reply within 1 business day</li>
+        <li>Cancel anytime, 30 days' notice</li>
+      </ul>
+    </article>
+  </div>
+  <p class="services-note">Hosting and domain not included (about $15 to $25 CAD a year).</p>
+  <a href="mailto:mehdi.fakhri30@gmail.com?subject=Website%20for%20my%20business" class="btn btn-primary">Get a free quote</a>
 </section>
 
 <hr class="full-divider">
